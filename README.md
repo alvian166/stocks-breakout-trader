@@ -29,8 +29,8 @@ TSLAX +2.9% up with a mild fade. This bot is built for exactly that shape:
 
 Dev-window grade (local, official harness): **+3.49 USDC net PnL,
 32 trades over 4 symbols, max drawdown 1.5%** — past the dev gate with
-the race guardrails (≥20 trades, ≤25% drawdown) already met, and still
-positive (+0.41) with every fee doubled.
+the race guardrails (≥20 trades, ≤25% drawdown) already met on the dev
+window, and still positive (+0.41) with every fee doubled.
 
 ## Layout
 
